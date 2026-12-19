@@ -400,13 +400,13 @@
       flex-direction: column;
       gap: 16px;
     }
-    /* Desktop two-column layout only: nudges the "Experience" label down to
-       start at the same height as "Technical Skills" on the right (which
-       sits lower, below the taller Latest Solo Project card). Scoped to
-       desktop since the single-column mobile/tablet order doesn't have two
-       independent column tops to line up. */
+    /* Desktop two-column layout only: nudges "Technical Skills" down to
+       start at the same height as the "Experience" label on the left (the
+       Latest Solo Project card above it is shorter than the left column's
+       bio). Scoped to desktop since the single-column mobile/tablet order
+       doesn't have two independent column tops to line up. */
     @media (min-width: 881px) {
-      #experience { margin-top: 39px; }
+      #skills { margin-top: 37px; }
     }
     @media (max-width: 640px) {
       .stack { gap: 28px; }
@@ -844,68 +844,41 @@
               </div>
             </div>
 
-            <p class="project-desc">Earzbook transcribes everything you watch and listen to — live — and turns your week into a shareable recap card: themes, insights, and highlights for you and your friends.</p>
+            <p class="project-desc">Earzbook turns everything you listen to into an action you take. Each day's podcasts, audiobooks and lectures become a room in your own 2D game world — and it opens when you do one real step in your life.</p>
 
             <div class="project-features">
               <div class="project-feature">
                 <span class="project-feature-icon">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <path d="M4 12v0M8 7v10M12 4v16M16 7v10M20 12v0"></path>
+                    <path d="M6 20V5a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v15"></path><path d="M4 20h16"></path><circle cx="14.5" cy="12.5" r="0.7" fill="currentColor" stroke="none"></circle>
                   </svg>
                 </span>
                 <div>
-                  <h4>Live, in ~99 languages</h4>
-                  <p>Sub-second streaming transcription that auto-detects and switches language mid-sentence.</p>
+                  <h4>A new room every day</h4>
+                  <p>What you heard becomes a room in your world, furnished with things from it.</p>
                 </div>
               </div>
               <div class="project-feature">
                 <span class="project-feature-icon">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <rect x="5" y="4" width="14" height="16" rx="2"></rect>
-                    <path d="M8 8h8M8 12h8M8 16h4"></path>
+                    <circle cx="8" cy="12" r="3.5"></circle><path d="M11.5 12H20M17 12v3M14.5 12v2"></path>
                   </svg>
                 </span>
                 <div>
-                  <h4>Weekly recap cards</h4>
-                  <p>Your week's listening auto-distills into a themed, shareable card — public, friends-only, or private, your call.</p>
+                  <h4>Unlock it with a real step</h4>
+                  <p>Enrol in a course, set up a saving, send the application. Upload a screenshot as proof and the door opens.</p>
                 </div>
               </div>
               <div class="project-feature">
                 <span class="project-feature-icon">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <circle cx="12" cy="12" r="8"></circle>
-                    <circle cx="12" cy="12" r="4.5"></circle>
-                    <path d="M12 12 4 8M12 12v-8"></path>
+                    <circle cx="6.5" cy="10" r="1.6"></circle><circle cx="10.5" cy="6.5" r="1.6"></circle><circle cx="15.5" cy="6.5" r="1.6"></circle><circle cx="19" cy="10" r="1.6"></circle><path d="M12.8 11c-2.6 0-5 3-5 5.2 0 1.7 1.4 2.3 2.8 2.3.9 0 1.4-.4 2.2-.4s1.3.4 2.2.4c1.4 0 2.8-.6 2.8-2.3 0-2.2-2.4-5.2-5-5.2z"></path>
                   </svg>
                 </span>
                 <div>
-                  <h4>Knowledge Radar &amp; Timeline</h4>
-                  <p>Every session auto-sorted into themes — watch your intellectual interests take shape and shift, week over week.</p>
+                  <h4>Pip, your AI pet</h4>
+                  <p>A companion that remembers everything you've heard and every step you've taken. Ask it anything, and visit friends' rooms.</p>
                 </div>
-              </div>
-            </div>
-
-            <div class="project-links">
-              <a class="btn btn-primary btn-sm" href="https://play.google.com/store/apps/details?id=com.earzbook" target="_blank" rel="noopener">
-                <svg class="icon-18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M6 15a6 6 0 0 1 12 0z"></path>
-                  <path d="M6 15v3a1.5 1.5 0 0 0 1.5 1.5h9A1.5 1.5 0 0 0 18 18v-3"></path>
-                  <path d="M8 9 6.5 6.5M16 9l1.5-2.5"></path>
-                  <path d="M4.5 15v3.5M19.5 15v3.5M9.5 19.5V22M14.5 19.5V22"></path>
-                  <circle cx="9.5" cy="11.5" r="0.6" fill="currentColor" stroke="none"></circle>
-                  <circle cx="14.5" cy="11.5" r="0.6" fill="currentColor" stroke="none"></circle>
-                </svg>
-                Android app
-              </a>
-              <div class="project-links-row">
-                <a class="btn btn-ghost btn-sm" href="https://chromewebstore.google.com/detail/earzbook-hear-beyond-word/ngafmplnfibagfeailjopndgdpignjjg" target="_blank" rel="noopener">
-                  <svg class="icon-18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <circle cx="12" cy="12" r="9"></circle>
-                    <circle cx="12" cy="12" r="3.4"></circle>
-                    <path d="M12 8.6h8.6M8.9 13.9 4.6 6.5M15.1 13.9l-4.3 7.4"></path>
-                  </svg>
-                  Chrome
-                </a>
               </div>
             </div>
 
